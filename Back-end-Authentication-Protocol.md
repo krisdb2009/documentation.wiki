@@ -12,7 +12,7 @@ Optionally, a username and password may be passed to the ***Auth Provider*** and
 
 ### Data Flow
 
-![term](/uploads/ff8ea4b60d9f3041a321c0e0ee250e76/term.png)
+![term](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/backend.png)
 
 ### Responses
 
